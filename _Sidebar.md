@@ -1,7 +1,6 @@
 
-老齐python教程
+# 老齐python教程
 
-python教程-1
+# python教程-1
 
-
-https://github.com/qiwsir/python-1
+# https://github.com/qiwsir/python-1
